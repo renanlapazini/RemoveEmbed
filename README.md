@@ -23,3 +23,7 @@ If you type `<` right before pasting, the link is pasted as is, so you don't end
 1. Download [`RemoveEmbed.plugin.js`](RemoveEmbed.plugin.js).
 2. Move it to the BetterDiscord plugins folder (in Discord: **User Settings → Plugins → Open Plugins Folder**).
 3. Enable **RemoveEmbed** in the plugin list.
+
+## License
+
+[MIT](LICENSE)
